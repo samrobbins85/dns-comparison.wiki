@@ -1,0 +1,1 @@
+The styling for this project is handled through [Tailwind CSS](https://tailwindcss.com/). This is a CSS framework that allows for styling by adding classes to HTML elements. You can read more about it on their documentation, but all you need to know when reading the code is that the classes map as you would expect to CSS classes.
