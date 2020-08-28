@@ -1,7 +1,7 @@
 There are two components in this application, they can be found in `components`.
 
 ## Navbar
-This is a simple component to add a navigation bar to all the pages. If you want to add more links to the navbar, this is the place to do it.#
+This is a simple component to add a navigation bar to all the pages. If you want to add more links to the navbar, this is the place to do it.
 
 ## Table
 This is a more complicated component aimed at abstracting away the complexity of the paginated table on the bulk page. It is implemented using the `react-table` library.
